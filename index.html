@@ -7,19 +7,20 @@
     <link rel="icon" sizes="360x360" href="/assets/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.json" />
-    <title>鎌倉 光臣</title>
-    <meta name="description" content="フリーランスのソフトウェアエンジニア、鎌倉光臣のサイト" />
-    <meta name="keywords" content="akiomi,kamakura,akiomik,鎌倉光臣,0m1.io" />
+    <title>鎌倉 光臣 | フリーランスのソフトウェアエンジニア</title>
+    <meta name="description" content="決済システムや金融情報サービスなど、Webサービスの設計・開発・運用に15年ほど携わっています。フロントエンドからバックエンド、データベース、インフラまで担当します。新規開発と、既存システムの改修や保守を受けています。" />
     <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#1c1917" media="(prefers-color-scheme: dark)" />
     <meta property="og:url" content="https://0m1.io" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="鎌倉 光臣" />
-    <meta property="og:description" content="フリーランスのソフトウェアエンジニア、鎌倉光臣のサイト" />
+    <meta property="og:title" content="鎌倉 光臣 | フリーランスのソフトウェアエンジニア" />
+    <meta property="og:description" content="決済システムや金融情報サービスなど、Webサービスの設計・開発・運用に15年ほど携わっています。フロントエンドからバックエンド、データベース、インフラまで担当します。新規開発と、既存システムの改修や保守を受けています。" />
     <meta property="og:site_name" content="0m1.io" />
-    <meta property="og:image" content="https://0m1.io/assets/favicon.png" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:image" content="https://0m1.io/icons/460x460.jpg" />
+    <meta property="og:image:alt" content="鎌倉 光臣のアイコン" />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:image" content="https://0m1.io/assets/favicon.png" />
+    <meta name="twitter:image" content="https://0m1.io/icons/460x460.jpg" />
     <link rel="me" href="https://github.com/akiomik" />
     <link rel="me" href="https://www.instagram.com/akiomik" />
     <link rel="me" href="https://njump.me/0m1.io" />
@@ -30,26 +31,35 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "0m1.io",
-        "alternateName": ["Akiomi Kamakura", "鎌倉光臣", "akiomik"],
-        "about": "フリーランスのソフトウェアエンジニア、鎌倉光臣のサイト",
-        "url": "https://0m1.io",
-        "image": "https://0m1.io/assets/favicon.svg",
-        "author": {
-          "@type": "Person",
-          "name": "Akiomi Kamakura",
-          "alternateName": "鎌倉光臣",
-          "jobTitle": "ソフトウェアエンジニア",
-          "url": "https://0m1.io",
-          "email": "kamakura@0m1.io",
-          "sameAs": [
-            "https://github.com/akiomik",
-            "https://bsky.app/profile/omi.bsky.social",
-            "https://njump.me/0m1.io",
-            "https://www.instagram.com/akiomik"
-          ]
-        }
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "0m1.io",
+            "alternateName": ["Akiomi Kamakura", "鎌倉光臣", "akiomik"],
+            "url": "https://0m1.io"
+          },
+          {
+            "@type": "ProfilePage",
+            "url": "https://0m1.io",
+            "inLanguage": "ja",
+            "mainEntity": {
+              "@type": "Person",
+              "name": "鎌倉 光臣",
+              "alternateName": ["鎌倉光臣", "Akiomi Kamakura", "akiomik"],
+              "description": "フリーランスのソフトウェアエンジニア",
+              "jobTitle": "ソフトウェアエンジニア",
+              "url": "https://0m1.io",
+              "image": "https://0m1.io/icons/460x460.jpg",
+              "sameAs": [
+                "https://github.com/akiomik",
+                "https://bsky.app/profile/omi.bsky.social",
+                "https://njump.me/0m1.io",
+                "https://www.instagram.com/akiomik",
+                "https://speakerdeck.com/akiomik"
+              ]
+            }
+          }
+        ]
       }
     </script>
     <!-- Google tag (gtag.js) -->
@@ -88,7 +98,8 @@
         <p>新規開発と、既存システムの改修や保守を受けています。言語やフレームワークは問いません。</p>
         <p>
           お仕事のご相談やお問い合わせは、<span class="inline-block">こちらまでお気軽にどうぞ。</span><br />
-          <a href="mailto:kamakura@0m1.io" class="notranslate text-lg underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200">kamakura@0m1.io</a>
+          <!-- Without this marker, Cloudflare hides the address from readers that do not run JavaScript. The entities stop simple harvesters. -->
+          <!--email_off--><a href="mailto:&#107;&#97;&#109;&#97;&#107;&#117;&#114;&#97;&#64;&#48;&#109;&#49;&#46;&#105;&#111;" class="notranslate text-lg underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200">&#107;&#97;&#109;&#97;&#107;&#117;&#114;&#97;&#64;&#48;&#109;&#49;&#46;&#105;&#111;</a><!--/email_off-->
         </p>
       </div>
 
