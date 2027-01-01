@@ -1,3 +1,15 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  /* Japanese line breaks: no small kana at a line start, no stray last character */
+  body {
+    line-break: strict;
+    text-wrap: pretty;
+  }
+
+  h2 {
+    word-break: auto-phrase;
+  }
+}

@@ -7,14 +7,14 @@
     <link rel="icon" sizes="360x360" href="/assets/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.json" />
-    <title>鎌倉 光臣 | フリーランスのWebエンジニア</title>
-    <meta name="description" content="フリーランスのWebエンジニア、鎌倉光臣のサイト。仕事の領域と技術、OSS、執筆と登壇の一覧。" />
+    <title>鎌倉 光臣 | ソフトウェアエンジニア</title>
+    <meta name="description" content="フリーランスのエンジニア、鎌倉光臣のサイトです。Webサービスを新しく作る仕事も、今あるシステムを直す仕事も受けています。" />
     <meta name="keywords" content="akiomi,kamakura,akiomik,鎌倉光臣,0m1.io" />
     <meta name="theme-color" content="#000" />
     <meta property="og:url" content="https://0m1.io" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="鎌倉 光臣 | フリーランスのWebエンジニア" />
-    <meta property="og:description" content="フリーランスのWebエンジニア、鎌倉光臣のサイト。仕事の領域と技術、OSS、執筆と登壇の一覧。" />
+    <meta property="og:title" content="鎌倉 光臣 | ソフトウェアエンジニア" />
+    <meta property="og:description" content="フリーランスのエンジニア、鎌倉光臣のサイトです。Webサービスを新しく作る仕事も、今あるシステムを直す仕事も受けています。" />
     <meta property="og:site_name" content="0m1.io" />
     <meta property="og:image" content="https://0m1.io/assets/favicon.png" />
     <meta name="twitter:card" content="summary" />
@@ -24,23 +24,29 @@
     <link rel="me" href="https://njump.me/0m1.io" />
     <link rel="me" href="https://bsky.app/profile/omi.bsky.social" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="/dist/main-3abc.min.css" rel="stylesheet" />
-    <link rel="preload" href="https://use.fontawesome.com/releases/v6.5.1/css/all.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link href="/dist/main-1403.min.css" rel="stylesheet" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "0m1.io",
         "alternateName": ["Akiomi Kamakura", "鎌倉光臣", "akiomik"],
-        "about": "フリーランスのWebエンジニア、鎌倉光臣のサイト。仕事の領域と技術、OSS、執筆と登壇の一覧。",
+        "about": "フリーランスのエンジニア、鎌倉光臣のサイトです。Webサービスを新しく作る仕事も、今あるシステムを直す仕事も受けています。",
         "url": "https://0m1.io",
         "image": "https://0m1.io/assets/favicon.svg",
         "author": {
           "@type": "Person",
           "name": "Akiomi Kamakura",
           "alternateName": "鎌倉光臣",
-          "jobTitle": "フリーランスのWebエンジニア",
-          "url": "https://0m1.io"
+          "jobTitle": "ソフトウェアエンジニア",
+          "url": "https://0m1.io",
+          "email": "kamakura@0m1.io",
+          "sameAs": [
+            "https://github.com/akiomik",
+            "https://bsky.app/profile/omi.bsky.social",
+            "https://njump.me/0m1.io",
+            "https://www.instagram.com/akiomik"
+          ]
         }
       }
     </script>
@@ -54,197 +60,101 @@
       gtag('config', 'G-3X62G6JWKZ');
     </script>
   </head>
-  <body class="flex flex-col bg-stone-50">
-    <main class="flex flex-col md:flex-row justify-center items-center md:items-start p-8 sm:p-12 gap-12">
-      <section class="md:sticky md:top-12 shrink-0 flex flex-col items-center rounded py-10 px-6 w-72 gap-12 shadow text-center bg-white text-stone-900">
-        <div class="flex flex-col items-center gap-6">
-          <img
-            src="assets/96x96.webp"
-            srcset="assets/96x96.webp 1x, assets/192x192.webp 2x"
-            alt="Akiomi Kamakura's icon"
-            class="w-24 h-24 rounded-full mx-auto border"
-          />
-
-          <div class="flex flex-col items-center gap-4">
-            <p>フリーランスのWebエンジニア</p>
-            <div class="text-xl">
-              <h1>鎌倉 光臣</h1>
-              <p lang="en">Akiomi Kamakura</p>
-            </div>
-          </div>
+  <body class="bg-stone-50 text-stone-900 leading-relaxed">
+    <main class="mx-auto max-w-2xl px-6 pt-6 sm:pt-16">
+      <header class="flex items-center gap-4">
+        <img
+          src="assets/96x96.webp"
+          srcset="assets/96x96.webp 1x, assets/192x192.webp 2x"
+          alt=""
+          width="96"
+          height="96"
+          class="w-16 h-16 sm:w-20 sm:h-20 rounded-full border"
+        />
+        <div>
+          <h1 class="text-2xl sm:text-3xl font-bold leading-tight">鎌倉 光臣</h1>
+          <p class="text-sm text-stone-600"><span lang="en">Akiomi Kamakura</span></p>
+          <p class="text-sm text-stone-600">ソフトウェアエンジニア</p>
         </div>
+      </header>
 
-        <address class="flex flex-col items-center gap-1.5 not-italic">
-          <p>
-            <a href="https://0m1.io" target="_blank" rel="noopener me" class="notranslate">https://0m1.io</a>
-          </p>
-          <div aria-hidden="true" class="select-none text-stone-300">・</div>
-          <p>
-            <a href="https://github.com/akiomik" target="_blank" rel="noopener me">
-              <i title="github" class="fa-brands fa-github" aria-hidden="true"></i>
-              <span class="sr-only">github:</span>
-              <span class="notranslate">akiomik</span>
-            </a>
-          </p>
-          <p>
-            <a href="https://www.instagram.com/akiomik" target="_blank" rel="noopener me">
-              <i title="instagram" class="fa-brands fa-instagram" aria-hidden="true"></i>
-              <span class="sr-only">instagram:</span>
-              <span class="notranslate">akiomik</span>
-            </a>
-          </p>
-          <p>
-            <a href="https://njump.me/0m1.io" target="_blank" rel="noopener me">
-              <i title="nostr" class="fa-solid fa-feather" aria-hidden="true"></i>
-              <span class="sr-only">nostr:</span>
-              <span class="notranslate">0m1.io</span>
-            </a>
-          </p>
-          <p>
-            <a href="https://bsky.app/profile/omi.bsky.social" target="_blank" rel="noopener me">
-              <i title="bluesky" class="fa-solid fa-at" aria-hidden="true"></i>
-              <span class="sr-only">bluesky:</span>
-              <span class="notranslate">omi.bsky.social</span>
-            </a>
-          </p>
-          <p>
-            <a href="lightning:akiomik@getalby.com" target="_blank" rel="noopener">
-              <i title="lightning address" class="fa-solid fa-bolt" aria-hidden="true"></i>
-              <span class="sr-only">lightning address:</span>
-              <span class="notranslate">akiomik@getalby.com</span>
-            </a>
-          </p>
-        </address>
+      <div class="mt-5 sm:mt-8 flex flex-col gap-3 sm:gap-4 sm:text-lg sm:leading-relaxed">
+        <p>フリーランスのエンジニアです。15年、Webサービスを作ってきました。いまも企業のサービスの開発に加わり、画面からサーバーまで担当しています。</p>
+        <p>新しく作る仕事も、今あるシステムを直す仕事も受けています。作った人がもういなくても、どの言語で書かれていても、中身を調べて直します。</p>
+        <p>「この画面が動かない」「こんなものが欲しい」くらいの説明で十分です。メールをください。</p>
+      </div>
+
+      <p class="mt-5 sm:mt-8">
+        <a href="mailto:kamakura@0m1.io" class="notranslate block sm:inline-block rounded-lg bg-stone-900 px-8 py-3 text-center text-lg font-bold text-white hover:bg-stone-700">kamakura@0m1.io</a>
+      </p>
+
+      <section class="mt-16">
+        <h2 class="text-xl font-bold">作ったもの</h2>
+        <ul class="mt-6 flex flex-col gap-6">
+          <li>
+            <h3 class="font-bold"><a href="https://github.com/akiomik/mado" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">mado</a></h3>
+            <p class="mt-1">Markdownの書き方の誤りを見つけるツール。GitLabのドキュメント約1,500ファイルを0.13秒で調べます。定番のmarkdownlintなら6.6秒かかる量です。</p>
+          </li>
+          <li>
+            <h3 class="font-bold"><a href="https://github.com/akiomik/pilgram" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">pilgram</a></h3>
+            <p class="mt-1">写真にInstagram風のフィルターをかけるPythonのライブラリ。2019年に公開し、今も更新しています。月に約4万回ダウンロードされています。</p>
+          </li>
+          <li>
+            <h3 class="font-bold"><a href="https://nosey.vercel.app" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">Nosey</a></h3>
+            <p class="mt-1">分散型SNS「Nostr」の投稿を検索するWebサービス。投稿した人や期間で絞り込めます。</p>
+          </li>
+          <li>
+            <h3 class="font-bold"><a href="https://github.com/akiomik/textlint-rule-ja-hiraku" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">textlint-rule-ja-hiraku</a></h3>
+            <p class="mt-1">「丁度良かった」を「ちょうどよかった」に。ひらがなのほうが読みやすい漢字を見つけて直します。</p>
+          </li>
+          <li>
+            <h3 class="font-bold"><a href="https://github.com/akiomik/nowhear" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">nowhear</a></h3>
+            <p class="mt-1">再生中の曲名を、Windows、macOS、Linuxのどれでも同じコードで取得できるRustのライブラリ。</p>
+          </li>
+        </ul>
       </section>
 
-      <div class="flex flex-col gap-10 w-full max-w-xl">
-        <section class="flex flex-col gap-3">
-          <h2 class="text-lg font-medium">仕事</h2>
-          <p>Web開発を約15年続けている、フリーランスのエンジニアです。</p>
-          <ul class="flex flex-col gap-2">
-            <li>
-              <p>領域: フルスタックのWeb開発 (フロントエンドからバックエンドまで)</p>
-            </li>
-            <li>
-              <p>仕事でよく使う言語: Ruby、TypeScript、Rust</p>
-            </li>
-          </ul>
-          <p>コードの書き方と保守の続け方は、以下のOSSで確かめられます。</p>
-          <p>仕事の相談: <a href="mailto:kamakura@0m1.io" class="underline notranslate">kamakura@0m1.io</a></p>
-        </section>
+      <section class="mt-16">
+        <h2 class="text-xl font-bold">ほかの人が作ったソフトウェアの修正と機能追加</h2>
+        <ul class="mt-6 flex flex-col gap-5">
+          <li>
+            <h3 class="font-bold"><a href="https://github.com/pytest-dev/pytest/pull/5294" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">pytest</a> <span class="text-sm font-normal text-stone-600">(2019年)</span></h3>
+            <p class="mt-1">Pythonのテストツール。テスト名の設定が効かない不具合を修正</p>
+          </li>
+          <li>
+            <h3 class="font-bold"><a href="https://github.com/rubocop/rubocop-rspec/pull/1307" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">RuboCop RSpec</a> <span class="text-sm font-normal text-stone-600">(2022年)</span></h3>
+            <p class="mt-1">Rubyのテストコードを検査するツール。検査ルールを追加</p>
+          </li>
+          <li>
+            <h3 class="font-bold"><a href="https://github.com/carrierwaveuploader/carrierwave/pull/1370" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">CarrierWave</a> <span class="text-sm font-normal text-stone-600">(2014年)</span></h3>
+            <p class="mt-1">Rubyのファイルアップロード用ライブラリ。RSpec 3に対応</p>
+          </li>
+          <li>
+            <h3 class="font-bold"><a href="https://github.com/dense-analysis/ale/pull/4701" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">ALE</a> <span class="text-sm font-normal text-stone-600">(2024年)</span></h3>
+            <p class="mt-1">Vimのコード検査プラグイン。JavaScriptの整形ツールBiomeに対応</p>
+          </li>
+        </ul>
+      </section>
 
-        <section class="flex flex-col gap-3">
-          <h2 class="text-lg font-medium">主なOSS</h2>
-          <ul class="flex flex-col gap-4">
-            <li>
-              <p><a href="https://github.com/akiomik/mado" target="_blank" rel="noopener" class="underline notranslate">mado</a></p>
-              <p>Rust製のMarkdown linter。READMEのベンチマークでは、markdownlint、markdownlint-cli、markdownlint-cli2の約49〜60倍の速さ</p>
-              <p class="text-sm text-stone-600">2024年12月公開、GitHubのスター428</p>
-            </li>
-            <li>
-              <p><a href="https://github.com/akiomik/pilgram" target="_blank" rel="noopener" class="underline notranslate">pilgram</a></p>
-              <p>Pythonの画像フィルターライブラリ</p>
-              <p class="text-sm text-stone-600">2019年2月公開、月間約44,400ダウンロード</p>
-            </li>
-            <li>
-              <p><a href="https://github.com/akiomik/nowhear" target="_blank" rel="noopener" class="underline notranslate">nowhear</a></p>
-              <p>再生中の曲の情報を、Linux、macOS、Windowsで同じように取得できるRustライブラリ</p>
-              <p class="text-sm text-stone-600">2026年1月公開、累計約9,400ダウンロード</p>
-            </li>
-            <li>
-              <p><a href="https://github.com/akiomik/tears" target="_blank" rel="noopener" class="underline notranslate">tears</a></p>
-              <p>The Elm Architectureに基づく、RustのTUIフレームワーク</p>
-              <p class="text-sm text-stone-600">2025年12月公開、累計約2,250ダウンロード</p>
-            </li>
-          </ul>
-          <p class="text-sm text-stone-600">数値は2027年1月1日に確認</p>
-        </section>
-
-        <section class="flex flex-col gap-3">
-          <h2 class="text-lg font-medium">そのほかのOSS</h2>
-          <ul class="flex flex-col gap-2">
-            <li>
-              <p><a href="https://github.com/akiomik/vimeo-dl" target="_blank" rel="noopener" class="underline notranslate">vimeo-dl</a>: 再生用のJSONマニフェストからVimeoの動画を保存するCLI (Go)</p>
-            </li>
-            <li>
-              <p><a href="https://github.com/akiomik/nostui" target="_blank" rel="noopener" class="underline notranslate">nostui</a>: Nostrのターミナルクライアント (Rust)</p>
-            </li>
-            <li>
-              <p><a href="https://github.com/akiomik/hubot-chatwork" target="_blank" rel="noopener" class="underline notranslate">hubot-chatwork</a>: HubotをChatworkで使うためのアダプター (CoffeeScript)</p>
-            </li>
-            <li>
-              <p><a href="https://github.com/akiomik/nostrends" target="_blank" rel="noopener" class="underline notranslate">Nostrends</a>、<a href="https://github.com/akiomik/nosey" target="_blank" rel="noopener" class="underline notranslate">Nosey</a>、<a href="https://github.com/akiomik/nosli" target="_blank" rel="noopener" class="underline notranslate">Nosli</a>: Nostrの投稿の人気順表示、検索、まとめ作成のWebアプリ (TypeScript)</p>
-            </li>
-          </ul>
-          <p><a href="https://github.com/akiomik?tab=repositories" target="_blank" rel="noopener" class="underline">GitHubのリポジトリ一覧</a></p>
-        </section>
-
-        <section class="flex flex-col gap-3">
-          <h2 class="text-lg font-medium">ほかの開発者のOSSへの貢献</h2>
-          <ul class="flex flex-col gap-2">
-            <li>
-              <p>Slim-Lint (Slimテンプレートのlinter): 特定のタグや属性の使用を禁止するルールを2つ追加 (<a href="https://github.com/sds/slim-lint/pull/179" target="_blank" rel="noopener" class="underline notranslate">#179</a>、<a href="https://github.com/sds/slim-lint/pull/183" target="_blank" rel="noopener" class="underline notranslate">#183</a>)</p>
-            </li>
-            <li>
-              <p>ALE (Vimの構文チェックと整形のプラグイン): JavaScriptの整形と修正でBiomeに対応 (<a href="https://github.com/dense-analysis/ale/pull/4701" target="_blank" rel="noopener" class="underline notranslate">#4701</a>)</p>
-            </li>
-            <li>
-              <p>Amethyst (NostrのAndroidクライアント): 日本語訳を追加 (<a href="https://github.com/vitorpamplona/amethyst/pull/498" target="_blank" rel="noopener" class="underline notranslate">#498</a>)</p>
-            </li>
-            <li>
-              <p>rx-nostr (Nostr用のTypeScriptライブラリ): TypeScriptのNodeNext形式に対応 (<a href="https://github.com/penpenpng/rx-nostr/pull/25" target="_blank" rel="noopener" class="underline notranslate">#25</a>)</p>
-            </li>
-          </ul>
-        </section>
-
-        <section class="flex flex-col gap-3">
-          <h2 class="text-lg font-medium">執筆</h2>
-          <ul class="flex flex-col gap-2">
-            <li>
-              <p><a href="https://gihyo.jp/magazine/SD/archive/2023/202309" target="_blank" rel="noopener" class="underline">Software Design 2023年9月号</a></p>
-              <p>連載「新時代の分散SNS Nostr」第3回「Nostrの関連サービスを見てみよう」</p>
-            </li>
-            <li>
-              <p><a href="https://blog.0m1.io" target="_blank" rel="noopener" class="underline">ブログ</a></p>
-            </li>
-          </ul>
-        </section>
-
-        <section class="flex flex-col gap-3">
-          <h2 class="text-lg font-medium">登壇</h2>
-          <ul class="flex flex-col gap-3">
-            <li>
-              <p><a href="https://speakerdeck.com/akiomik/svelte-and-nostr" target="_blank" rel="noopener" class="underline">Svelte &amp; Nostr</a></p>
-              <p><a href="https://speakerdeck.com/akiomik/about-nostr-custom-feed" target="_blank" rel="noopener" class="underline">Nostrのカスタムフィードの現状</a></p>
-              <p class="text-sm text-stone-600">2023年8月、Nostr勉強会 #3</p>
-            </li>
-            <li>
-              <p><a href="https://speakerdeck.com/akiomik/learning-xrpc" target="_blank" rel="noopener" class="underline">速習XRPC</a></p>
-              <p class="text-sm text-stone-600">2023年4月、Bluesky/ATProtocol勉強会 #1</p>
-            </li>
-            <li>
-              <p><a href="https://speakerdeck.com/akiomik/introduction-of-apps-developed-by-japanese" target="_blank" rel="noopener" class="underline">日本人が開発したアプリ紹介</a></p>
-              <p class="text-sm text-stone-600">2023年4月、Bluesky Meetup in Tokyo</p>
-            </li>
-            <li>
-              <p><a href="https://speakerdeck.com/akiomik/about-nosli-and-nip-33" target="_blank" rel="noopener" class="underline">Nostr版togetterのNosliとNIP-33</a></p>
-              <p class="text-sm text-stone-600">2023年3月、Nostr勉強会 #1</p>
-            </li>
-            <li>
-              <p><a href="https://speakerdeck.com/akiomik/bluesky-and-android" target="_blank" rel="noopener" class="underline">Bluesky と Android</a></p>
-              <p class="text-sm text-stone-600">2023年3月、Bluesky/ATProtocol勉強会 #0</p>
-            </li>
-            <li>
-              <p><a href="https://speakerdeck.com/akiomik/about-nostrends" target="_blank" rel="noopener" class="underline">話題の投稿がみれるサービス Nostrendsをつくったよ</a></p>
-              <p class="text-sm text-stone-600">2023年2月、Nostr勉強会 #0</p>
-            </li>
-          </ul>
-        </section>
-      </div>
+      <section class="mt-16">
+        <h2 class="text-xl font-bold">書いたもの、話したこと</h2>
+        <ul class="mt-6 flex flex-col gap-3">
+          <li><a href="https://gihyo.jp/magazine/SD/archive/2023/202309" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">Software Design 2023年9月号</a> 連載「新時代の分散SNS Nostr」第3回 (技術評論社)</li>
+          <li><a href="https://speakerdeck.com/akiomik/svelte-and-nostr" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">Svelte &amp; Nostr</a> (Nostr勉強会 #3、2023年8月)</li>
+          <li><a href="https://speakerdeck.com/akiomik/learning-xrpc" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">速習XRPC</a> (Bluesky/ATProtocol勉強会 #1、2023年4月)</li>
+          <li><a href="https://speakerdeck.com/akiomik" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">ほかの発表資料</a></li>
+        </ul>
+      </section>
     </main>
 
-    <footer class="text-center p-8">
-      <p lang="en">&copy; 2023 Akiomi Kamakura</p>
+    <footer class="mx-auto mt-20 max-w-2xl border-t border-stone-300 px-6 py-8 text-sm text-stone-600">
+      <p>仕事の相談 <a href="mailto:kamakura@0m1.io" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 notranslate">kamakura@0m1.io</a></p>
+      <p class="mt-3 flex flex-wrap gap-x-5 gap-y-2">
+        <a href="https://github.com/akiomik" rel="me" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">GitHub</a>
+        <a href="https://bsky.app/profile/omi.bsky.social" rel="me" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">Bluesky</a>
+        <a href="https://njump.me/0m1.io" rel="me" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">Nostr</a>
+        <a href="https://www.instagram.com/akiomik" rel="me" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">Instagram</a>
+      </p>
     </footer>
   </body>
 </html>
