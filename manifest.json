@@ -6,7 +6,7 @@
   "display": "standalone",
   "background_color": "#e5e7eb",
   "theme_color": "#000",
-  "description": "フリーランスのエンジニア、鎌倉光臣のサイトです。",
+  "description": "フリーランスのソフトウェアエンジニア、鎌倉光臣のサイト",
   "icons": [
     {
       "src": "assets/favicon-192x192.png",
