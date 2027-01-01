@@ -3,6 +3,9 @@
   <head>
     <meta charset="utf-8">
     <link rel="canonical" href="https://0m1.io" />
+    <link rel="alternate" hreflang="ja" href="https://0m1.io" />
+    <link rel="alternate" hreflang="en" href="https://0m1.io/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://0m1.io/en/" />
     <link rel="icon" sizes="any" href="/assets/favicon.svg" type="image/svg+xml" />
     <link rel="icon" sizes="360x360" href="/assets/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
@@ -17,6 +20,7 @@
     <meta property="og:description" content="決済システムや金融情報サービスなど、Webサービスの設計・開発・運用に15年ほど携わっています。フロントエンドからバックエンド、データベース、インフラまで担当します。新規開発と、既存システムの改修や保守を受けています。" />
     <meta property="og:site_name" content="0m1.io" />
     <meta property="og:locale" content="ja_JP" />
+    <meta property="og:locale:alternate" content="en_US" />
     <meta property="og:image" content="https://0m1.io/icons/460x460.jpg" />
     <meta property="og:image:alt" content="鎌倉 光臣のアイコン" />
     <meta name="twitter:card" content="summary" />
@@ -27,7 +31,7 @@
     <link rel="me" href="https://bsky.app/profile/omi.bsky.social" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="color-scheme" content="light dark">
-    <link href="/dist/main-d8de.min.css" rel="stylesheet" />
+    <link href="/dist/main-ba30.min.css" rel="stylesheet" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -73,7 +77,11 @@
     </script>
   </head>
   <body class="bg-stone-50 dark:bg-stone-900 text-stone-900 dark:text-stone-200 leading-relaxed">
-    <main class="mx-auto max-w-2xl px-6 pt-8 sm:pt-16">
+    <nav class="mx-auto max-w-2xl px-6 pt-4 text-right text-sm text-stone-600 dark:text-stone-400">
+      <a href="/en/" lang="en" hreflang="en" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200">English</a>
+    </nav>
+
+    <main class="mx-auto max-w-2xl px-6 pt-2 sm:pt-7">
       <header class="flex items-center gap-4">
         <svg viewBox="0 0 7 7" aria-hidden="true" shape-rendering="crispEdges" class="w-16 h-16 rounded-full border dark:border-white bg-white">
           <rect x="2" y="1" width="1" height="1" fill="#fedc45" />
