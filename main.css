@@ -3,6 +3,11 @@
 @tailwind utilities;
 
 @layer base {
+  /* Declares both schemes, so Safari does not recolor the page by itself */
+  :root {
+    color-scheme: light dark;
+  }
+
   /* Japanese line breaks: no small kana at a line start, no stray last character */
   body {
     line-break: strict;

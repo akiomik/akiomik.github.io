@@ -10,7 +10,8 @@
     <title>鎌倉 光臣</title>
     <meta name="description" content="フリーランスのソフトウェアエンジニア、鎌倉光臣のサイト" />
     <meta name="keywords" content="akiomi,kamakura,akiomik,鎌倉光臣,0m1.io" />
-    <meta name="theme-color" content="#000" />
+    <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1c1917" media="(prefers-color-scheme: dark)" />
     <meta property="og:url" content="https://0m1.io" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="鎌倉 光臣" />
@@ -24,7 +25,8 @@
     <link rel="me" href="https://njump.me/0m1.io" />
     <link rel="me" href="https://bsky.app/profile/omi.bsky.social" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="/dist/main-19da.min.css" rel="stylesheet" />
+    <meta name="color-scheme" content="light dark">
+    <link href="/dist/main-d8de.min.css" rel="stylesheet" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -60,10 +62,10 @@
       gtag('config', 'G-3X62G6JWKZ');
     </script>
   </head>
-  <body class="bg-stone-50 text-stone-900 leading-relaxed">
+  <body class="bg-stone-50 dark:bg-stone-900 text-stone-900 dark:text-stone-200 leading-relaxed">
     <main class="mx-auto max-w-2xl px-6 pt-8 sm:pt-16">
       <header class="flex items-center gap-4">
-        <svg viewBox="0 0 7 7" aria-hidden="true" shape-rendering="crispEdges" class="w-16 h-16 rounded-full border bg-white">
+        <svg viewBox="0 0 7 7" aria-hidden="true" shape-rendering="crispEdges" class="w-16 h-16 rounded-full border dark:border-white bg-white">
           <rect x="2" y="1" width="1" height="1" fill="#fedc45" />
           <rect x="3" y="1" width="1" height="1" fill="#000" />
           <rect x="4" y="1" width="1" height="1" fill="#000" />
@@ -77,7 +79,7 @@
         </svg>
         <div>
           <h1 class="text-2xl font-bold leading-tight">鎌倉 光臣</h1>
-          <p lang="en" class="text-sm text-stone-600">Akiomi Kamakura</p>
+          <p lang="en" class="text-sm text-stone-600 dark:text-stone-400">Akiomi Kamakura</p>
         </div>
       </header>
 
@@ -85,8 +87,8 @@
         <p>フリーランスのソフトウェアエンジニアです。決済システムや金融情報サービスなど、Webサービスの設計・開発・運用に15年ほど携わっています。フロントエンドからバックエンド、データベース、インフラまで担当します。</p>
         <p>新規開発と、既存システムの改修や保守を受けています。言語やフレームワークは問いません。</p>
         <p>
-          お仕事のご相談やお問い合わせは、こちらまでお気軽にどうぞ。<br />
-          <a href="mailto:kamakura@0m1.io" class="notranslate text-lg underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">kamakura@0m1.io</a>
+          お仕事のご相談やお問い合わせは、<span class="inline-block">こちらまでお気軽にどうぞ。</span><br />
+          <a href="mailto:kamakura@0m1.io" class="notranslate text-lg underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200">kamakura@0m1.io</a>
         </p>
       </div>
 
@@ -94,19 +96,19 @@
         <h2 class="text-lg font-bold">主な経歴</h2>
         <dl class="mt-4 flex flex-col gap-4">
           <div class="sm:grid sm:grid-cols-[9rem_1fr]">
-            <dt class="text-stone-600">2020年〜現在</dt>
+            <dt class="text-stone-600 dark:text-stone-400">2020年〜現在</dt>
             <dd>金融情報サービスのフロントエンド・バックエンド・インフラの設計・開発・運用 <span class="whitespace-nowrap">(フリーランス)</span></dd>
           </div>
           <div class="sm:grid sm:grid-cols-[9rem_1fr]">
-            <dt class="text-stone-600">2017年</dt>
+            <dt class="text-stone-600 dark:text-stone-400">2017年</dt>
             <dd>上場企業のサイト改修 <span class="whitespace-nowrap">(フリーランス)</span></dd>
           </div>
           <div class="sm:grid sm:grid-cols-[9rem_1fr]">
-            <dt class="text-stone-600">2014年</dt>
+            <dt class="text-stone-600 dark:text-stone-400">2014年</dt>
             <dd>自社Webサービスと、受託でのアプリ・バックエンドの設計・開発、AWSでのインフラ設計 <span class="whitespace-nowrap">(CTO)</span></dd>
           </div>
           <div class="sm:grid sm:grid-cols-[9rem_1fr]">
-            <dt class="text-stone-600">2011年〜2014年</dt>
+            <dt class="text-stone-600 dark:text-stone-400">2011年〜2014年</dt>
             <dd>大手IT企業の決済システムのDBA・保守開発・運用、出向先でのソーシャルゲーム開発 <span class="whitespace-nowrap">(会社員)</span></dd>
           </div>
         </dl>
@@ -116,46 +118,46 @@
         <h2 class="text-lg font-bold">OSS</h2>
         <ul class="mt-4 flex flex-col gap-4">
           <li>
-            <h3><a href="https://github.com/akiomik/mado" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">mado</a></h3>
+            <h3><a href="https://github.com/akiomik/mado" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200">mado</a></h3>
             <p>Rust製のMarkdownリンター。markdownlintより約50倍高速</p>
           </li>
           <li>
-            <h3><a href="https://github.com/akiomik/pilgram" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">pilgram</a></h3>
+            <h3><a href="https://github.com/akiomik/pilgram" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200">pilgram</a></h3>
             <p>Instagram風のフィルターを画像にかけるPythonライブラリ</p>
           </li>
           <li>
-            <h3><a href="https://github.com/akiomik/nowhear" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">nowhear</a></h3>
+            <h3><a href="https://github.com/akiomik/nowhear" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200">nowhear</a></h3>
             <p>再生中の曲の情報を取得するRustライブラリ。Linux、macOS、Windowsに対応</p>
           </li>
-          <li><a href="https://github.com/akiomik?tab=repositories" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">ほかのリポジトリ</a></li>
+          <li><a href="https://github.com/akiomik?tab=repositories" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200">ほかのリポジトリ</a></li>
         </ul>
       </section>
 
       <section class="mt-12">
         <h2 class="text-lg font-bold">OSSへの主な貢献</h2>
         <ul class="mt-4 flex flex-col gap-2">
-          <li><a href="https://github.com/pytest-dev/pytest/pull/5294" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">pytest</a>: テストIDをリストで渡すとエスケープを無効にできない不具合の修正</li>
-          <li><a href="https://github.com/rubocop/rubocop-rspec/pull/1307" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">RuboCop RSpec</a>: HaveHttpStatus Copの追加</li>
-          <li><a href="https://github.com/carrierwaveuploader/carrierwave/pull/1370" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">CarrierWave</a>: RSpecマッチャーのRSpec 3対応</li>
-          <li><a href="https://github.com/dense-analysis/ale/pull/4701" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">ALE</a>: Biomeへの対応</li>
+          <li><a href="https://github.com/pytest-dev/pytest/pull/5294" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200">pytest</a>: テストIDをリストで渡すとエスケープを無効にできない不具合の修正</li>
+          <li><a href="https://github.com/rubocop/rubocop-rspec/pull/1307" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200">RuboCop RSpec</a>: HaveHttpStatus Copの追加</li>
+          <li><a href="https://github.com/carrierwaveuploader/carrierwave/pull/1370" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200">CarrierWave</a>: RSpecマッチャーのRSpec 3対応</li>
+          <li><a href="https://github.com/dense-analysis/ale/pull/4701" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200">ALE</a>: Biomeへの対応</li>
         </ul>
       </section>
 
       <section class="mt-12">
         <h2 class="text-lg font-bold">執筆・登壇</h2>
         <ul class="mt-4 flex flex-col gap-2">
-          <li><a href="https://gihyo.jp/magazine/SD/archive/2023/202309" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">Software Design 2023年9月号</a> 連載「新時代の分散SNS Nostr」第3回 (技術評論社)</li>
-          <li><a href="https://speakerdeck.com/akiomik" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">発表資料の一覧</a></li>
+          <li><a href="https://gihyo.jp/magazine/SD/archive/2023/202309" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200">Software Design 2023年9月号</a> 連載「新時代の分散SNS Nostr」第3回 (技術評論社)</li>
+          <li><a href="https://speakerdeck.com/akiomik" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200">発表資料の一覧</a></li>
         </ul>
       </section>
     </main>
 
-    <footer class="mx-auto mt-16 max-w-2xl px-6 pb-12 text-sm text-stone-600">
+    <footer class="mx-auto mt-16 max-w-2xl px-6 pb-12 text-sm text-stone-600 dark:text-stone-400">
       <p class="flex flex-wrap gap-x-5 gap-y-2">
-        <a href="https://github.com/akiomik" rel="me" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">GitHub</a>
-        <a href="https://bsky.app/profile/omi.bsky.social" rel="me" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">Bluesky</a>
-        <a href="https://njump.me/0m1.io" rel="me" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">Nostr</a>
-        <a href="https://www.instagram.com/akiomik" rel="me" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900">Instagram</a>
+        <a href="https://github.com/akiomik" rel="me" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200">GitHub</a>
+        <a href="https://bsky.app/profile/omi.bsky.social" rel="me" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200">Bluesky</a>
+        <a href="https://njump.me/0m1.io" rel="me" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200">Nostr</a>
+        <a href="https://www.instagram.com/akiomik" rel="me" class="underline underline-offset-4 decoration-stone-400 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200">Instagram</a>
       </p>
     </footer>
   </body>
